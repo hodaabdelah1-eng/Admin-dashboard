@@ -1,0 +1,9 @@
+.layout {
+  display: flex;        /* يخلي السايد بار والمحتوى جنب بعض */
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1;              /* المحتوى ياخد باقي الشاشة */
+  background: #f5f5f5;
+}
